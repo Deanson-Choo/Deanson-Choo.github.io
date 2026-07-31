@@ -4,7 +4,7 @@ import ProjectCard from "@/components/ProjectCard";
 const projects = [
     {
         title: "ReccoMe",
-        techs: ["React Native", "Tailwind CSS", "Express.js", "PostgreSQL", "Mapbox"],
+        techs: ["React Native", "Express.js", "PostgreSQL", "Mapbox"],
         description:
             "Developed a food-mapping mobile application for users to log, rate and track their favourite restaurants on an interactive map.",
         githubUrl: "https://github.com/Deanson-Choo/ReccoMe",
