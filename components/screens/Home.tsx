@@ -14,9 +14,9 @@ export default function Home() {
                     <Link href="https://www.linkedin.com/in/Deanson-Choo/" target="_blank">
                         <FaLinkedin className="text-secondary text-2xl hover:opacity-70" />
                     </Link>
-                    <button className="rounded-full bg-accent px-5 py-2 text-sm font-semibold text-primary hover:bg-accent/80 hover:cursor-pointer transition-colors">
+                    <a className="rounded-full bg-accent px-5 py-2 text-sm font-semibold text-primary hover:bg-accent/80 hover:cursor-pointer transition-colors" href="/Deanson_Choo_Resume.pdf" target="_blank" download="Deanson_Choo_Resume.pdf">
                         Download Resume
-                    </button>
+                    </a>
                 </div>
             </div>
             <div className="relative h-64 w-64 sm:h-80 sm:w-80 lg:h-96 lg:w-96">
