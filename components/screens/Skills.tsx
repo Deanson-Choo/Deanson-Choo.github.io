@@ -19,7 +19,7 @@ const skillCategories = [
   },
   {
     title: "Tools & Testing",
-    skills: ["Git", "Postman", "K6", "Supervisor"]
+    skills: ["Git", "Postman", "K6"]
   }
 ];
 
